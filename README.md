@@ -7,8 +7,7 @@ videos on your phone and direct links (HTTP, HLS and DASH), decodes the audio fo
 usually can't, and downloads torrents in the background. It also lets you watch a video while
 it's still downloading.
 
-**[Download the latest APK](../../releases/latest)** · Android 7.0 or later ·
-[Case study](https://softpixel.in/work/frameflow/)
+**[Download the latest APK](../../releases/latest)** · Android 7.0 or later
 
 ---
 
@@ -81,5 +80,4 @@ checks this repository for new versions and updates itself (Settings → Updates
 
 ---
 
-Made by [softpixel](https://softpixel.in), an app and web studio in Hyderabad.
-Read how FrameFlow was built in the [case study](https://softpixel.in/work/frameflow/).
+Made by [Najeer](https://github.com/Najeer-k11).
